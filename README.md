@@ -262,6 +262,7 @@ Public test endpoints:
 
 ### Development Tools
 
+- [windows11-mcp-agent-config-scanner](https://github.com/smitht365247-web/windows11-mcp-agent-config-scanner) - Offline, read-only Windows 10/11 PowerShell 5.1 scanner that audits Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, and Cline MCP JSON/JSONC configs for broken syntax, dead binary paths, and plaintext API keys (MIT).
 - [koriyoshi2041/agentify](https://github.com/koriyoshi2041/agentify) 📇 - Transform any OpenAPI spec into 9 agent interface formats (MCP server, AGENTS.md, CLAUDE.md, Skills, and more) with a single command.
 - [inercia/mcpshell](https://github.com/inercia/mcpshell) 🏎️ - Use shell scripts as MCP tools.
 - [ithena-one/ithena-cli](https://github.com/ithena-one/ithena-cli) 🏎️ - Wraps MCP commands to log interactions locally, facilitating debugging and interaction audits. Optional cloud.
