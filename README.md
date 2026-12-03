@@ -303,6 +303,7 @@ Public test endpoints:
 
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Official MCP specification
 - [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
+- [MCPcad](https://mcpcad.com.br/mcps/) — Curated directory and compatibility guide for CAD & BIM MCP servers (AutoCAD, Revit, Archicad, Rhino, Blender, Civil 3D, IFC)
 
 ## Tutorials
 
@@ -314,3 +315,4 @@ Public test endpoints:
 
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
+- [awesome-cad-mcp](https://github.com/LuccaRomagnolli/awesome-cad-mcp) — Curated list of MCP servers for CAD, BIM, architecture, and engineering
