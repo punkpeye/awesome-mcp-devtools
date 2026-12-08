@@ -258,6 +258,7 @@ Public test endpoints:
 - [sidclawhq/platform](https://github.com/sidclawhq/platform) 📇 – A governance proxy for MCP servers that adds policy-based access control, human approval workflows, and hash-chain audit trails. Wraps any upstream MCP server with zero code changes via `.mcp.json` configuration.
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) 🐍 – An MCP stdio to SSE transport gateway
 - [TBXark/mcp-proxy](https://github.com/TBXark/mcp-proxy) 🏎️ - An MCP proxy server that aggregates multiple MCP resource servers through a single HTTP server
+- [intellicore-a2a-mcp](https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp) 📇 🐍 - Client SDK (Node + Python, zero dependencies) and MCP stdio bridge for a hosted metered gateway: A2A + MCP skills for Korean-market compliance (statutory business-disclosure inspection, payment-gateway configuration scan, multilingual document rendering).
 - [aakashh242/remote-mcp-adapter](https://github.com/aakashh242/remote-mcp-adapter) 🐍 - An MCP gateway that fixes the "remote filesystem" problem: client sent files become staged uploads, server generated files become fetchable MCP resources.
 
 ### Development Tools
