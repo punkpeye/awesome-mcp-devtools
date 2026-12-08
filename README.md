@@ -212,8 +212,6 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [KryptosAI/mcp-observatory](https://github.com/KryptosAI/mcp-observatory) 📇 - CLI + MCP server for testing MCP servers. Health scoring (0-100), schema quality audits, protocol conformance checks, JUnit/SARIF CI output, and badge generation. Works as both a CLI tool and an MCP server that AI agents can use to test other servers.
 - [Booyaka101/mcp-vet](https://github.com/Booyaka101/mcp-vet) 📇 - Zero-config CLI and library that scans MCP server source (TypeScript/JavaScript/Python) for patterns that break under the 2026-07-28 MCP spec, with autofix, SARIF output, and CI-ready exit codes.
 - [metopq/mcp-guard](https://github.com/metopq/mcp-guard) - Zero-dependency CLI and GitHub Action that audits MCP servers and configs for tool poisoning, prompt injection, leaked credentials, unpinned supply-chain commands, and broken inputSchemas, with SARIF 2.1.0 output.
-- 
-
 
 ### Authorization Testing
 > Resources for testing MCP servers with authentication and authorization
