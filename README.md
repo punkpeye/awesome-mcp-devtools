@@ -222,6 +222,7 @@ Public test endpoints:
 - [Asana MCP Server](https://mcp.asana.com/sse) - Production SSE endpoint for testing OAuth flows
 - [Sentry MCP Server](https://mcp.sentry.dev/sse) - Production SSE endpoint for testing OAuth flows  
 - [Atlassian MCP Server](https://mcp.atlassian.com/v1/sse) - Production SSE endpoint for testing OAuth flows (requires allowlisting)
+- [OLEG x402 MCP Tools & FORED.ID Audit](https://x402.fored.id) - 435+ live Model Context Protocol (MCP) developer, security, and web audit tools with pay-per-call x402 API and instant web security/SEO reports ([fored.id/audit](https://fored.id/audit)).
 
 ## Libraries
 
