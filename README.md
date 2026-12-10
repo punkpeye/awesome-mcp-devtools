@@ -211,6 +211,8 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [xkumakichi/veridict](https://github.com/xkumakichi/veridict) 📇 - Runtime trust scoring middleware for MCP servers. Logs tool executions, classifies failures (timeout/error/validation), applies time-decay weighting, and produces a trust verdict (yes/caution/no).
 - [KryptosAI/mcp-observatory](https://github.com/KryptosAI/mcp-observatory) 📇 - CLI + MCP server for testing MCP servers. Health scoring (0-100), schema quality audits, protocol conformance checks, JUnit/SARIF CI output, and badge generation. Works as both a CLI tool and an MCP server that AI agents can use to test other servers.
 - [Booyaka101/mcp-vet](https://github.com/Booyaka101/mcp-vet) 📇 - Zero-config CLI and library that scans MCP server source (TypeScript/JavaScript/Python) for patterns that break under the 2026-07-28 MCP spec, with autofix, SARIF output, and CI-ready exit codes.
+- [anikolaidis01/mcp-token-budget](https://github.com/anikolaidis01/mcp-token-budget) 📇 - Bundle-size check for MCP servers: measures how many tokens your tool definitions cost an agent on every request, shows the change per tool in each pull request, and fails CI over a budget. CLI and GitHub Action.
+- [anikolaidis01/mcp-secret-fix](https://github.com/anikolaidis01/mcp-secret-fix) 📇 - Finds API keys pasted into MCP config files (Cursor, VS Code, Claude Code, Gemini CLI and 7 more clients) and rewrites them to each client's own env-var or prompt syntax, moving the values to a git-ignored `.env`. Also a GitHub Action.
 
 ### Authorization Testing
 > Resources for testing MCP servers with authentication and authorization
@@ -235,6 +237,7 @@ Public test endpoints:
 - [traceloop/openllmetry#opentelemetry-instrumentation-mcp](https://github.com/traceloop/openllmetry/tree/main/packages/opentelemetry-instrumentation-mcp) 🐍 - OpenTelemetry instrumentation for MCP Python that captures tool calls, notifications, listing, initialization handshakes and propagates traces from client to server.
 - [olgasafonova/mcp-otel-go](https://github.com/olgasafonova/mcp-otel-go) 🏎️ - OpenTelemetry instrumentation for Go MCP servers using the official go-sdk. One middleware call adds tracing and metrics for every method, following the OTel semantic conventions for MCP.
 - [DenisTheM/monapi](https://github.com/DenisTheM/monapi) 📇 - Add per-tool x402 micropayments to any MCP server. Agents pay in USDC per tool call — no API keys, no signup. Also supports Express and Next.js.
+- [anikolaidis01/mcp-exit-with-parent](https://github.com/anikolaidis01/mcp-exit-with-parent) 📇 - Makes MCP stdio servers exit when the client that started them goes away (stdin closed, client killed, or left behind by `npx` or a shell). One line in a Node server, or a wrapper for servers in any language.
 
 ## Utilities
 
