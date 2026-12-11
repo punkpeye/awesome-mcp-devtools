@@ -191,6 +191,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [dhyansraj/mcp-mesh](https://github.com/dhyansraj/mcp-mesh) 🐍 📇 - Distributed orchestration framework for MCP servers with automatic discovery, dependency injection, and Kubernetes-native scaling
 - [xmcp](https://github.com/basementstudio/xmcp) 📇 - A TypeScript framework with file-system routing & complete toolkit
 - [Kryfto](https://github.com/ExceptionRegret/Kryfto) 📇 - Open-source web-browsing backend for AI agents with a 42-tool MCP server for Claude Code/Cursor/Codex, REST API for n8n/Zapier/Make, federated multi-engine search, and enterprise infrastructure
+- [diegobelarmino/flowloom](https://github.com/diegobelarmino/flowloom) 🐍 - Declarative multi-agent orchestration over MCP: agents and topology in TOML, JSONL trace with deterministic replay and per-agent token/cost report. Stdlib only, Python 3.11+.
 
 ## Testing Tools
 > Tools for testing MCP servers and clients
