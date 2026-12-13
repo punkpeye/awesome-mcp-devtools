@@ -279,6 +279,8 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [Tray.ai MCP config generator](https://tray.ai/tools/mcp-config-generator/) - Free browser tool that writes the exact MCP config or install command for Claude Desktop, Claude Code, Cursor, VS Code, Windsurf and ChatGPT.
+- [Tray.ai OpenAPI MCP readiness checker](https://tray.ai/tools/openapi-mcp-readiness/) - Paste an OpenAPI or Swagger spec and see what an AI agent needs before the API becomes an MCP tool: operation names, descriptions, auth, pagination and errors.
 
 ## Hosting
 
