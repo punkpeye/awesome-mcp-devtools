@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [entsforge/mcp-audit](https://github.com/entsforge/mcp-audit) 🐍 - Zero-dependency Python CLI that statically audits MCP configs across 10+ clients (secrets, unpinned runners, risky Docker flags) and live-probes servers via JSON-RPC 2.0 for tool-schema token bloat, prompt injection, and SHA-256 rug-pull drift.
 
 ## Hosting
 
