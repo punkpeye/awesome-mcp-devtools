@@ -301,6 +301,7 @@ Public test endpoints:
 
 > Documentation, guides, standards, and learning materials for Model Context Protocol and MCP server development.
 
+- [ClickJoy MCP Config Converter](https://clickjoy.app/mcp-config-converter) — Zero-upload browser-local converter and validator for MCP JSON/JSONC configs across Claude Desktop, Claude Code, Cursor, Windsurf, VS Code (`servers`), and Google Antigravity CLI (`serverUrl`), with automatic secret masking.
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Official MCP specification
 - [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 
