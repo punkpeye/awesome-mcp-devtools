@@ -135,6 +135,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 
 ### C#/.NET
 
+- [recursive-ai-oss/onemodelcontext-csharp](https://github.com/recursive-ai-oss/onemodelcontext-csharp) #️⃣ - A C# SDK for MCP clients and servers: the 2026-07-28 revision and the older ones behind one API, stdio and Streamable HTTP, generated tool schemas, OAuth on both sides, NativeAOT-ready
 - [salty-flower/ModelContextProtocol.NET](https://github.com/salty-flower/ModelContextProtocol.NET) #️⃣ - A C# SDK for building MCP servers on .NET 9 with NativeAOT compatibility ⚡ 🔌
 
 ### Scala
