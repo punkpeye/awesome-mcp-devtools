@@ -195,6 +195,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 ## Testing Tools
 > Tools for testing MCP servers and clients
 
+- [agentrail-co/agentrail](https://github.com/agentrail-co/agentrail) 📇 - Apache-2.0 CLI (`npx agentrail-cli check`), GitHub Action, and self-hosted engine with 139 agent-readiness checks covering MCP servers, tool descriptions, OAuth metadata, WebMCP, and OpenAPI.
 - [AgentTrust](https://github.com/assister-xyz/quality-oracle) 🐍 - Quality verification service for MCP servers. Automated challenge-response testing with LLM judge consensus, adversarial probes, and IRT adaptive question calibration.
 - [mclenhard/mcp-evals](https://github.com/mclenhard/mcp-evals) 🤖 - Package and Github action for running evals. 
 - [mcpjam/inspector](https://github.com/MCPJam/inspector) - Testing and debugging MCP servers.
