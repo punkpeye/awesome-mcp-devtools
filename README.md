@@ -262,6 +262,7 @@ Public test endpoints:
 
 ### Development Tools
 
+- [QAQ-A-A/mcp-confsync](https://github.com/QAQ-A-A/mcp-confsync) 🐍 - Zero-dependency CLI that keeps one master MCP server config and syncs it across 9 AI coding tools (Claude Code, Codex, Antigravity, Gemini CLI, Cursor, VS Code, Claude Desktop, Windsurf, Zed), with conservative merging and timestamped backups. Install via `pipx install mcp-confsync`.
 - [koriyoshi2041/agentify](https://github.com/koriyoshi2041/agentify) 📇 - Transform any OpenAPI spec into 9 agent interface formats (MCP server, AGENTS.md, CLAUDE.md, Skills, and more) with a single command.
 - [inercia/mcpshell](https://github.com/inercia/mcpshell) 🏎️ - Use shell scripts as MCP tools.
 - [ithena-one/ithena-cli](https://github.com/ithena-one/ithena-cli) 🏎️ - Wraps MCP commands to log interactions locally, facilitating debugging and interaction audits. Optional cloud.
