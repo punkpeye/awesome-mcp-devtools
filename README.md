@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) 🦀 - Single-binary safe Rust MCP server and atomic multi-client config installer (`mini-mcpd --mcp-config --write` for 9 AI clients) unifying signed-in Chrome MV3 automation, native OS accessibility control, shell/PTY, and filesystem tools (`cargo install mini-mcpd`).
 
 ## Hosting
 
