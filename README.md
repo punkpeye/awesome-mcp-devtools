@@ -314,3 +314,4 @@ Public test endpoints:
 
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
+- [open-lists/awesome-mcp-servers](https://github.com/open-lists/awesome-mcp-servers)
