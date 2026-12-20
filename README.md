@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [gentle-hui-grok/mcp-tax](https://github.com/gentle-hui-grok/mcp-tax) 🐍 - Audits the token cost ("tax") of your MCP servers' tool definitions before you type a word: auto-detects Claude Code, Claude Desktop, Cursor and VS Code configs, calls `tools/list` like a client, ranks servers and individual tools by tokens and % of context window, cross-checks session logs for unused tools, and suggests config fixes (`--fix`). Install: `uvx mcp-tax`.
 
 ## Hosting
 
