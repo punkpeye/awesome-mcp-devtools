@@ -303,6 +303,7 @@ Public test endpoints:
 
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Official MCP specification
 - [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
+- [aicertexams-mcp](https://github.com/jackgaven-ai/aicertexams-mcp) - Lightweight MCP server providing Anthropic Claude Certification (CCAR-F, CCDV-F, CCAR-P) exam blueprints and structured practice resources from aicertexams.com.
 
 ## Tutorials
 
