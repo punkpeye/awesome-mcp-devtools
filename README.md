@@ -303,6 +303,7 @@ Public test endpoints:
 
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Official MCP specification
 - [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
+- [Best MCP Servers](https://bestmcpservers.ai/) — Directory of MCP servers by category, stars and setup guides
 
 ## Tutorials
 
