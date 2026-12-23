@@ -240,6 +240,8 @@ Public test endpoints:
 
 > Useful tools for debugging, proxying, testing, and working with MCP servers
 
+- [Alook MCP Config Converter](https://alook.ai/tools/mcp-config-converter) 📇 - Free, client-side Apache-2.0 converter and validator for MCP JSON/TOML configurations across Claude Code, Codex, Cursor, VS Code, Windsurf, and OpenCode ([source](https://github.com/alookai/alook)).
+
 ### Proxies and Gateways
 
 - [adiom-data/grpcmcp](https://github.com/adiom-data/grpcmcp) 🏎️ - A MCP Server that allows access to gRPC API services.
