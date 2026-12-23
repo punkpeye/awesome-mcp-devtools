@@ -217,6 +217,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 
 - [NapthaAI/http-oauth-mcp-server](https://github.com/NapthaAI/http-oauth-mcp-server) 📇 - Example implementation of a remote MCP server with OAuth authentication
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk/tree/main/examples/servers/simple-auth/mcp_simple_auth) 🐍 🎖️ - Example authenticated SSE server in the official Python SDK
+- [yahelamos1811-maker/mcp-oauth-preflight](https://github.com/yahelamos1811-maker/mcp-oauth-preflight) 🐍 - Offline, zero-dependency CLI for checking MCP OAuth discovery metadata, PKCE capability, and exact callback matching against supplied configuration.
 
 Public test endpoints:
 - [Asana MCP Server](https://mcp.asana.com/sse) - Production SSE endpoint for testing OAuth flows
