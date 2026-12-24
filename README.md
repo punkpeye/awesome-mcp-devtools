@@ -259,6 +259,7 @@ Public test endpoints:
 - [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) 🐍 – An MCP stdio to SSE transport gateway
 - [TBXark/mcp-proxy](https://github.com/TBXark/mcp-proxy) 🏎️ - An MCP proxy server that aggregates multiple MCP resource servers through a single HTTP server
 - [aakashh242/remote-mcp-adapter](https://github.com/aakashh242/remote-mcp-adapter) 🐍 - An MCP gateway that fixes the "remote filesystem" problem: client sent files become staged uploads, server generated files become fetchable MCP resources.
+- [MartLLM](https://github.com/AL-Global-Org/martllm-claude-plugin) 🌐 - Hosted gateway in front of 1,400+ image, video, speech, music and chat models behind one key, with a `quote` tool that prices a call before it runs.
 
 ### Development Tools
 
