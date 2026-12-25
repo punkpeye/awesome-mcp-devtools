@@ -312,5 +312,6 @@ Public test endpoints:
 
 ## Related awesome lists:
 
+- [awesome-mcp-business](https://github.com/theagentexperiencecompany/awesome-mcp-business)
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
