@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [NyxSynth/nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) 🐍 - Zero-dependency Python 7-tool MCP server (v0.3.0), 3-line HTTP 402 spend-cap SDK, local `--demo` crash-recovery CLI, and `--inspect-db` / `--state-db` SQLite WAL audit tooling (PyPI and official MCP Registry `io.github.NyxSynth/nyxsynth-mcp`).
 
 ## Hosting
 
