@@ -177,6 +177,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 > High-level frameworks for working with MCP servers
 
 - [cordum-io/cordum](https://github.com/cordum-io/cordum) 🏎️ – Native MCP server from a safety-first agent orchestration platform. Supports stdio + HTTP/SSE transports with 6 tools (job submission, policy evaluation, output scanning, workflow triggering, audit queries, pool status) and 7 resources.
+- [elsheppo/chumbo](https://github.com/elsheppo/chumbo) 📇 - Open-source TypeScript framework, middleware, and CLI for building end-user Streamable HTTP MCP servers, inline `ui://` MCP Apps, and project-branded CLIs on Supabase Auth, Postgres, and RLS (includes `npx chumbo doctor` diagnostics for any Supabase MCP server).
 - [hasmcp/hasmcp-ce](https://github.com/hasmcp/hasmcp-ce) 🤖📇🏎️ - Convert your API to MCP server with built-in authentication, authorization, real-time request/response logs and metrics. HasMCP is a no-code, self-hosted API to MCP server bridge.
 - [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) 🤖 🔌 - Build effective agents with MCP servers using simple, composable patterns
 - [jcasare/mcp-craft](https://github.com/jcasare/mcp-craft) 📇 - CLI toolkit for scaffolding, testing, and registering MCP servers across Claude, Cursor, VS Code, Codex, and Gemini
