@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [D0bby999/anyprofile](https://github.com/D0bby999/anyprofile) 🏎️ - Open-source (AGPL-3.0) local antidetect browser and lightweight Android 12.1 VM runner with a built-in Realtime MCP server, encrypted `vault:*` credential autofill, and zero-token Hive-Mind replay for Claude Code, Cursor, and Codex.
 
 ## Hosting
 
