@@ -280,6 +280,8 @@ Public test endpoints:
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
 
+- [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) 🛡️ - MCP server (`npx soloknuckle-mcp`) giving AI agents production-hygiene tools: pre-flight checks, secret scanning, agent firewall, and rollback.
+
 ## Hosting
 
 > Libraries & platforms for hosting MCP servers.
