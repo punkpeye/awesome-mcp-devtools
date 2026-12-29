@@ -211,6 +211,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [xkumakichi/veridict](https://github.com/xkumakichi/veridict) 📇 - Runtime trust scoring middleware for MCP servers. Logs tool executions, classifies failures (timeout/error/validation), applies time-decay weighting, and produces a trust verdict (yes/caution/no).
 - [KryptosAI/mcp-observatory](https://github.com/KryptosAI/mcp-observatory) 📇 - CLI + MCP server for testing MCP servers. Health scoring (0-100), schema quality audits, protocol conformance checks, JUnit/SARIF CI output, and badge generation. Works as both a CLI tool and an MCP server that AI agents can use to test other servers.
 - [Booyaka101/mcp-vet](https://github.com/Booyaka101/mcp-vet) 📇 - Zero-config CLI and library that scans MCP server source (TypeScript/JavaScript/Python) for patterns that break under the 2026-07-28 MCP spec, with autofix, SARIF output, and CI-ready exit codes.
+- [P-04 MCP Compliance & Safety Smoke CLI](https://github.com/ldc861117/global-b2b-compliance-mcp/releases/tag/v1.0.0) 🐍 - Zero-dependency Python 3 3-second contract smoke CLI (`global-b2b-compliance-smoke-cli-v1.0.0.py`), multi-client zero-key IDE configs (Claude Desktop, Cursor, Windsurf, Cline, VS Code), and `SHA256SUMS.txt` for compliance & safety MCP servers ([Glama v1.0.0](https://glama.ai/mcp/servers/@ldc861117/global-b2b-compliance-mcp), [n8n #26394](https://n8n.io/workflows/26394)).
 
 ### Authorization Testing
 > Resources for testing MCP servers with authentication and authorization
