@@ -314,3 +314,5 @@ Public test endpoints:
 
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
+- [Tejo0507/anyface](https://github.com/Tejo0507/anyface) 🐍 - Turns a Python function into an MCP tool, and into a command line, a web form and a REST API.
+
