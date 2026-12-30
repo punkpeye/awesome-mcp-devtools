@@ -108,6 +108,7 @@ If an SDK is part of a monorepo, its popularity is counted as 0 stars.
 - [MCPcat](https://github.com/mcpcat/mcpcat-python-sdk) 🐍 - User analytics, session tracking, and live debugging for MCPs
 - [basementstudio/xmcp](http://github.com/raw-labs/mxcp) 🐍 - Open-source framework for building secure, testable, enterprise-grade MCP tools from SQL or Python on top of dbt + DuckDB.
 - [claw-army/claude-node](https://github.com/claw-army/claude-node) 🐍 - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
+- [Tejo0507/anyface](https://github.com/Tejo0507/anyface) 🐍 - Turns a Python function into an MCP tool, and into a command line, a web form and a REST API.
 
 ### Java
 
