@@ -227,6 +227,7 @@ Public test endpoints:
 
 > Reusable code libraries and components for MCP servers
 
+- [airframe](https://github.com/write2munish/airframe) 🐍 - Framework-neutral governance library for MCP sessions (`pip install 'airframe-harness[mcp]'`): allowlists, argument-aware call-bound human approvals, atomic budget gating, and local `0o600` JSONL audit traces outside the prompt.
 - [cnap-tech/codemode](https://github.com/cnap-tech/codemode) 📇 - Programmatic tool calling (Code Mode) for MCP — turn any OpenAPI spec into two sandboxed tools (search + execute) instead of hundreds of hand-written tools
 - [marimo-team/codemirror-mcp](https://github.com/marimo-team/codemirror-mcp) 📇 - CodeMirror extension that implements MCP for resource mentions and prompt commands
 - [jhgaylor/express-mcp-handlder](https://github.com/jhgaylor/express-mcp-handler) 📇 - Bind an MCP server to an express server using the StreamableHTTP Transport
