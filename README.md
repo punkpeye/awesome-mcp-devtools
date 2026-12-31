@@ -304,6 +304,8 @@ Public test endpoints:
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Official MCP specification
 - [Model Context Protocol (MCP) Quickstart](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)
 
+- [WareRushAI](https://warerushai.com) - Production OAuth 2.1 Remote MCP Server (`com.warerushai/warerushai`) for European e-commerce ERP, comparison-shopping feeds (GMC, Árukereső, Heureka, Idealo), and 18-language AI catalog orchestration.
+
 ## Tutorials
 
 * [Setup Claude Desktop App to Use a SQLite Database](https://youtu.be/wxCCzo9dGj0)
