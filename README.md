@@ -279,6 +279,7 @@ Public test endpoints:
 - [taskade/mcp](https://github.com/taskade/mcp/tree/main/packages/openapi-codegen) 📇 - Generate MCP tools from OpenAPI schemas. Supports auto-linking, response normalization, and MCP server integration.
 - [type-mcp/mcp-anything](https://github.com/type-mcp/mcp-anything) 🐍 - Auto-generates MCP servers from any codebase or API spec (FastAPI, Flask, Spring Boot, Express, Go, Rails, OpenAPI, GraphQL, gRPC) in one command.
 - [Writbase/writbase](https://github.com/Writbase/writbase) 📇 - MCP-native task management system for AI agent fleets with multi-agent permissions and inter-agent delegation.
+- [oursmemeg-dev/ours-mcp](https://github.com/oursmemeg-dev/ours-mcp) 📇 - Non-custodial perpetual DEX MCP server (48 remote tools at `https://api.ours.meme/api/mcp`) on BNB Smart Chain (DefiLlama-indexed) with 50x Pyth markets (BTC, ETH, BNB, SOL, 24/7 XAU Gold) and runnable zero-dependency scanner examples.
 
 ## Hosting
 
